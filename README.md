@@ -1,4 +1,7 @@
-# Bybit、Krak 和 Bitget Wallet 固定节点指南
+# Bybit、Krak 和 Bitget Wallet 固定节点规则
+
+Configurable wallet traffic routing rules for Shadowrocket, Stash, Clash Verge Rev and Mihomo. Routing does not guarantee a static IP or account availability.
+
 
 让三个服务匹配到的域名共用一个手动选定的节点，减少自动测速引起的出口切换。请先在客户端导入自己的机场订阅，再按下表选择一种方式。**不用把机场链接、令牌或节点密码发给任何人。**
 
@@ -94,3 +97,10 @@ rules:
 ## 规则范围
 
 Krak 按 Kraken 的支付应用处理。共享域名也会影响 Kraken 与 Bitget 交易所。第三方 RPC、DApp 和未列出的域名仍走原规则。固定节点无法防止供应商轮换公网 IP。需要同一公网 IP 时请使用经验证的静态出口。
+
+
+## 支持与反馈 / Support
+
+如果项目对你有帮助，欢迎在仓库右上角点击 ⭐ Star，方便之后找到更新。If this project helps, consider starring it. [反馈问题 / Issues](https://github.com/qjw951215-collab/stable-wallet-rules/issues) 时请不要附上账号、密码或私有订阅地址。
+
+**相关项目 / Related projects：** [Stash-Cards](https://github.com/qjw951215-collab/Stash-Cards)
