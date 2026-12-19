@@ -8,7 +8,7 @@ Configurable wallet traffic routing rules for Shadowrocket, Stash, Clash Verge R
 | 客户端 | 使用哪个文件 | 首次设置 |
 | --- | --- | --- |
 | [Shadowrocket（小火箭）](#shadowrocket) | `wallet.srmodule` | 默认跟随首页，可手动选节点 |
-| [Stash](#stash) | [wallet-auto.stoverride](https://github.com/qjw951215-collab/stable-wallet-rules/blob/stash/wallet-auto.stoverride) | 从台湾候选节点里选一个 |
+| [Stash](#stash) | [wallet-auto.stoverride](https://github.com/qjw951215-collab/stable-wallet-rules/blob/stash/wallet-auto.stoverride) | 在 `wallet` 组手动选节点 |
 | [Clash Verge Rev](#clash-verge-rev) | [override.js](override.js) | 修改脚本中的 `node` |
 | [Mihomo 等](#其他导入方式) | [rules.yaml](rules.yaml) 或 [prepend.yaml](prepend.yaml) | 在配置中指定节点 |
 
@@ -38,8 +38,8 @@ https://raw.githubusercontent.com/qjw951215-collab/stable-wallet-rules/stash/wal
 ~~~
 
 1. 在 **覆写 → ＋ → 从 URL 下载** 中粘贴上方地址，启用覆写，使用规则模式。
-2. 打开策略组 **钱包固定 · TW**，选定一个具体节点。通用版按名称筛选台湾、台北、Taiwan、TW 等候选项，不会按延迟自动切换，也无法仅凭名称核实实际出口。
-3. 若同时使用 [Stash-Cards](https://github.com/qjw951215-collab/Stash-Cards)，三张钱包卡读取这个组。卡片只负责检测，实际分流由覆写控制。
+2. 打开 **wallet** 策略组，手动选择一个节点。组内自动收录当前配置加载的全部节点，不限地区，不会按延迟自动切换。旧版升级后请重新选择，订阅更新后请确认所选节点仍可用。
+3. 若同时使用 [Stash-Cards](https://github.com/qjw951215-collab/Stash-Cards)，请确认钱包卡读取的策略组名称为 `wallet`。卡片只负责检测，实际分流由覆写控制。
 
 ## 验证与排查
 
@@ -48,7 +48,7 @@ https://raw.githubusercontent.com/qjw951215-collab/stable-wallet-rules/stash/wal
 | 遇到的问题 | 处理方法 |
 | --- | --- |
 | 小火箭显示 REJECT | 将「固定出口」设为「钱包手选」，在组内选择 PROXY 或具体节点后重新连接 |
-| Stash 组为空 | 检查订阅是否加载成功、节点名是否包含支持的地区标识。没有匹配节点时先停用相关应用 |
+| Stash 组为空 | 确认当前配置已加载节点、覆写已启用，且其他配置没有同名 `wallet` 组 |
 | 请求走了其他节点 | 检查路由模式、重名节点及优先命中的其他规则，关闭重复模块或覆写 |
 | 更新后节点改名或被删除 | 先暂停使用相关应用，重新填写参数或选择节点。节点失效时不保证自动阻断 |
 | 节点没变但 IP 变了 | 向服务商确认是否提供静态独享出口 |
