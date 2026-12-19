@@ -1,34 +1,33 @@
-name: 钱包固定节点 · 自动筛选台湾
-desc: 首次启用和订阅更新后请检查钱包固定 · TW 的实际节点
+name: wallet · 钱包手动选节点
+desc: 自动收录当前配置的全部节点，请在 wallet 组手动选择出口
 rules:
-- DOMAIN-SUFFIX,bybit.eu,钱包固定 · TW
-- DOMAIN,bybit.ada.support,钱包固定 · TW
-- DOMAIN,bybit-exchange.github.io,钱包固定 · TW
-- DOMAIN-SUFFIX,bitget.com,钱包固定 · TW
-- DOMAIN-SUFFIX,bybit.biz,钱包固定 · TW
-- DOMAIN-SUFFIX,bybit.cloud,钱包固定 · TW
-- DOMAIN-SUFFIX,bybit.com,钱包固定 · TW
-- DOMAIN-SUFFIX,bybit-global.com,钱包固定 · TW
-- DOMAIN-SUFFIX,bybitglobal.com,钱包固定 · TW
-- DOMAIN-SUFFIX,kraken.com,钱包固定 · TW
-- DOMAIN-SUFFIX,bycsi.com,钱包固定 · TW
-- DOMAIN-SUFFIX,bybitglobal.net,钱包固定 · TW
-- DOMAIN-SUFFIX,bybitapp.com,钱包固定 · TW
-- DOMAIN-SUFFIX,bybitcdn.com,钱包固定 · TW
-- DOMAIN-SUFFIX,bytick.com,钱包固定 · TW
-- DOMAIN-SUFFIX,byapis.com,钱包固定 · TW
-- DOMAIN-SUFFIX,krak.app,钱包固定 · TW
-- DOMAIN-SUFFIX,krak.com,钱包固定 · TW
-- DOMAIN-SUFFIX,kraken.app,钱包固定 · TW
-- DOMAIN-SUFFIX,kraken.tech,钱包固定 · TW
-- DOMAIN-SUFFIX,krakenstatic.com,钱包固定 · TW
-- DOMAIN-SUFFIX,bitgetwallet.com,钱包固定 · TW
-- DOMAIN-SUFFIX,bitkeep.com,钱包固定 · TW
-- DOMAIN-SUFFIX,bitkeep.org,钱包固定 · TW
-- DOMAIN-SUFFIX,bitkeep.io,钱包固定 · TW
-- DOMAIN-SUFFIX,bitgetimg.com,钱包固定 · TW
+- DOMAIN-SUFFIX,bybit.eu,wallet
+- DOMAIN,bybit.ada.support,wallet
+- DOMAIN,bybit-exchange.github.io,wallet
+- DOMAIN-SUFFIX,bitget.com,wallet
+- DOMAIN-SUFFIX,bybit.biz,wallet
+- DOMAIN-SUFFIX,bybit.cloud,wallet
+- DOMAIN-SUFFIX,bybit.com,wallet
+- DOMAIN-SUFFIX,bybit-global.com,wallet
+- DOMAIN-SUFFIX,bybitglobal.com,wallet
+- DOMAIN-SUFFIX,kraken.com,wallet
+- DOMAIN-SUFFIX,bycsi.com,wallet
+- DOMAIN-SUFFIX,bybitglobal.net,wallet
+- DOMAIN-SUFFIX,bybitapp.com,wallet
+- DOMAIN-SUFFIX,bybitcdn.com,wallet
+- DOMAIN-SUFFIX,bytick.com,wallet
+- DOMAIN-SUFFIX,byapis.com,wallet
+- DOMAIN-SUFFIX,krak.app,wallet
+- DOMAIN-SUFFIX,krak.com,wallet
+- DOMAIN-SUFFIX,kraken.app,wallet
+- DOMAIN-SUFFIX,kraken.tech,wallet
+- DOMAIN-SUFFIX,krakenstatic.com,wallet
+- DOMAIN-SUFFIX,bitgetwallet.com,wallet
+- DOMAIN-SUFFIX,bitkeep.com,wallet
+- DOMAIN-SUFFIX,bitkeep.org,wallet
+- DOMAIN-SUFFIX,bitkeep.io,wallet
+- DOMAIN-SUFFIX,bitgetimg.com,wallet
 proxy-groups:
-- name: 钱包固定 · TW
+- name: wallet
   type: select
-  filter: (?i)台湾|台灣|臺灣|臺湾|[台臺]北|[台臺]中|高雄|Taiwan|Taipei|Kaohsiung|🇹🇼|(^|[^a-z])T(W|PE)([^a-z]|$)
   include-all: true
