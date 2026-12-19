@@ -9,7 +9,6 @@ Configurable wallet traffic routing rules for Shadowrocket, Stash, Clash Verge R
 | --- | --- | --- |
 | [Shadowrocket（小火箭）](#shadowrocket) | `wallet.srmodule` | 默认跟随首页，可手动选节点 |
 | [Stash](#stash) | [wallet-auto.stoverride](https://github.com/qjw951215-collab/stable-wallet-rules/blob/stash/wallet-auto.stoverride) | 从台湾候选节点里选一个 |
-| [Stash 指定节点版](#stash) | [wallet.stoverride](https://github.com/qjw951215-collab/stable-wallet-rules/blob/stash/wallet.stoverride) | 仅适用节点名完全匹配的订阅 |
 | [Clash Verge Rev](#clash-verge-rev) | [override.js](override.js) | 修改脚本中的 `node` |
 | [Mihomo 等](#其他导入方式) | [rules.yaml](rules.yaml) 或 [prepend.yaml](prepend.yaml) | 在配置中指定节点 |
 
@@ -41,14 +40,6 @@ https://raw.githubusercontent.com/qjw951215-collab/stable-wallet-rules/stash/wal
 1. 在 **覆写 → ＋ → 从 URL 下载** 中粘贴上方地址，启用覆写，使用规则模式。
 2. 打开策略组 **钱包固定 · TW**，选定一个具体节点。通用版按名称筛选台湾、台北、Taiwan、TW 等候选项，不会按延迟自动切换，也无法仅凭名称核实实际出口。
 3. 若同时使用 [Stash-Cards](https://github.com/qjw951215-collab/Stash-Cards)，三张钱包卡读取这个组。卡片只负责检测，实际分流由覆写控制。
-
-### 指定节点版
-
-仅当订阅中有完整名称为 `🇨🇳 Taiwan 01` 的节点时使用。导入方法同上。此版本直接指定节点，不创建「钱包固定 · TW」组。**两版只启用一份。**
-
-~~~text
-https://raw.githubusercontent.com/qjw951215-collab/stable-wallet-rules/stash/wallet.stoverride
-~~~
 
 ## 验证与排查
 
