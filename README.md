@@ -7,7 +7,7 @@ Configurable wallet traffic routing rules for Shadowrocket, Stash, Clash Verge R
 
 | 客户端 | 使用哪个文件 | 首次设置 |
 | --- | --- | --- |
-| [Shadowrocket（小火箭）](#shadowrocket) | `wallet.srmodule` | 在「钱包手选」中选择节点 |
+| [Shadowrocket（小火箭）](#shadowrocket) | `wallet.srmodule` | 默认跟随首页，可手动选节点 |
 | [Stash](#stash) | [wallet-auto.stoverride](wallet-auto.stoverride) | 从台湾候选节点里选一个 |
 | [Stash 指定节点版](#stash) | [wallet.stoverride](wallet.stoverride) | 仅适用节点名完全匹配的订阅 |
 | [Clash Verge Rev](#clash-verge-rev) | [override.js](override.js) | 修改脚本中的 `node` |
@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/qjw951215-collab/stable-wallet-rules/shadowroc
 
 1. 进入 **配置 → 模块 → ＋**，粘贴上方地址并下载。旧版用户请先停用旧模块，换用上方新地址。以后直接刷新新模块。
 2. 启用模块，将「全局路由」设为「配置」。在模块的 **编辑参数 → 固定出口** 中确认值为 `钱包手选`。旧版若保留了节点名或 `REJECT`，需手动改为 `钱包手选` 才会使用分组。
-3. 打开代理分组 **钱包手选**，从已导入的节点中点选一个具体节点。首项 `REJECT` 用于阻断匹配请求。三个服务共用所选节点，分组不会按延迟自动切换。
+3. **默认跟随首页**。「钱包手选」默认选中 `PROXY`，无需另选节点。要固定出口，在组内点选具体节点。要恢复跟随，选回 `PROXY`。旧版若保留了 `REJECT`，请手动切换。
 4. 重新连接，按[验证步骤](#验证与排查)核对实际出口。换节点前先关闭相关应用，再回到同一分组选择。
 
 **直接指定节点**　如果看不到分组，或希望按名称指定，在「固定出口」里填入本机节点全名（例如 `TW 02`），保存并重新连接。此时分组选择无效。名称需唯一，并保留空格和符号。含英文逗号时建议用分组点选。
@@ -56,7 +56,7 @@ https://raw.githubusercontent.com/qjw951215-collab/stable-wallet-rules/main/wall
 
 | 遇到的问题 | 处理方法 |
 | --- | --- |
-| 小火箭显示 REJECT | 检查「固定出口」和「钱包手选」是否选了 REJECT，改为目标节点后重新连接 |
+| 小火箭显示 REJECT | 将「固定出口」设为「钱包手选」，在组内选择 PROXY 或具体节点后重新连接 |
 | Stash 组为空 | 检查订阅是否加载成功、节点名是否包含支持的地区标识。没有匹配节点时先停用相关应用 |
 | 请求走了其他节点 | 检查路由模式、重名节点及优先命中的其他规则，关闭重复模块或覆写 |
 | 更新后节点改名或被删除 | 先暂停使用相关应用，重新填写参数或选择节点。节点失效时不保证自动阻断 |
