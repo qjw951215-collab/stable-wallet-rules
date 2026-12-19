@@ -8,8 +8,8 @@ Configurable wallet traffic routing rules for Shadowrocket, Stash, Clash Verge R
 | 客户端 | 使用哪个文件 | 首次设置 |
 | --- | --- | --- |
 | [Shadowrocket（小火箭）](#shadowrocket) | `wallet.srmodule` | 默认跟随首页，可手动选节点 |
-| [Stash](#stash) | [wallet-auto.stoverride](wallet-auto.stoverride) | 从台湾候选节点里选一个 |
-| [Stash 指定节点版](#stash) | [wallet.stoverride](wallet.stoverride) | 仅适用节点名完全匹配的订阅 |
+| [Stash](#stash) | [wallet-auto.stoverride](https://github.com/qjw951215-collab/stable-wallet-rules/blob/stash/wallet-auto.stoverride) | 从台湾候选节点里选一个 |
+| [Stash 指定节点版](#stash) | [wallet.stoverride](https://github.com/qjw951215-collab/stable-wallet-rules/blob/stash/wallet.stoverride) | 仅适用节点名完全匹配的订阅 |
 | [Clash Verge Rev](#clash-verge-rev) | [override.js](override.js) | 修改脚本中的 `node` |
 | [Mihomo 等](#其他导入方式) | [rules.yaml](rules.yaml) 或 [prepend.yaml](prepend.yaml) | 在配置中指定节点 |
 
@@ -35,7 +35,7 @@ https://raw.githubusercontent.com/qjw951215-collab/stable-wallet-rules/shadowroc
 ### 通用版（建议 Stash 5.1 及以上）
 
 ~~~text
-https://raw.githubusercontent.com/qjw951215-collab/stable-wallet-rules/main/wallet-auto.stoverride
+https://raw.githubusercontent.com/qjw951215-collab/stable-wallet-rules/stash/wallet-auto.stoverride
 ~~~
 
 1. 在 **覆写 → ＋ → 从 URL 下载** 中粘贴上方地址，启用覆写，使用规则模式。
@@ -47,7 +47,7 @@ https://raw.githubusercontent.com/qjw951215-collab/stable-wallet-rules/main/wall
 仅当订阅中有完整名称为 `🇨🇳 Taiwan 01` 的节点时使用。导入方法同上。此版本直接指定节点，不创建「钱包固定 · TW」组。**两版只启用一份。**
 
 ~~~text
-https://raw.githubusercontent.com/qjw951215-collab/stable-wallet-rules/main/wallet.stoverride
+https://raw.githubusercontent.com/qjw951215-collab/stable-wallet-rules/stash/wallet.stoverride
 ~~~
 
 ## 验证与排查
