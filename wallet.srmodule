@@ -1,10 +1,10 @@
 #!name=钱包固定出口 · Bybit / Krak / Bitget Wallet
-#!desc=在「钱包手选」中选择一个节点，或编辑「固定出口」填写节点全名。
+#!desc=默认跟随首页节点。可在「钱包手选」中选择一个节点，或编辑「固定出口」填写节点全名。
 #!arguments=固定出口:钱包手选
-#!arguments-desc=固定出口：保留「钱包手选」使用分组，或填写唯一节点全名直接指定。填 REJECT 可阻断匹配请求。
+#!arguments-desc=固定出口：保留「钱包手选」使用分组（PROXY 跟随首页），或填写唯一节点全名直接指定。填 REJECT 可阻断匹配请求。
 
 [Proxy Group]
-钱包手选 = select,REJECT,policy-regex-filter=.*,select=0
+钱包手选 = select,PROXY,policy-regex-filter=.*,select=0
 
 [Rule]
 DOMAIN-SUFFIX,bybit.eu,{{{固定出口}}}
