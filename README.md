@@ -1,5 +1,7 @@
 # Bybit、Krak 和 Bitget Wallet 固定节点规则
 
+[项目与订阅总目录](https://github.com/qjw951215-collab/OpenClash-Loon-Rules#项目与订阅总目录) / 规则源 · 钱包 · [Loon 整合版](https://github.com/qjw951215-collab/Loon-Rules)
+
 Configurable wallet traffic routing rules for Shadowrocket, Stash, Clash Verge Rev and Mihomo. Routing does not guarantee a static IP or account availability.
 
 
