@@ -27,8 +27,24 @@ function main(config) {
     "DOMAIN-SUFFIX,bitkeep.com",
     "DOMAIN-SUFFIX,bitkeep.org",
     "DOMAIN-SUFFIX,bitkeep.io",
-    "DOMAIN-SUFFIX,bitgetimg.com"
-];
+    "DOMAIN-SUFFIX,bitgetimg.com",
+    "DOMAIN-SUFFIX,bgwapi.io",
+    "DOMAIN-SUFFIX,bitkeep.vip",
+    "DOMAIN-SUFFIX,bitgetwallet.io",
+    "DOMAIN-SUFFIX,bybit.tr",
+    "DOMAIN-SUFFIX,bybit.kz",
+    "DOMAIN-SUFFIX,bybitgeorgia.ge",
+    "DOMAIN-SUFFIX,bybit.ae",
+    "DOMAIN-SUFFIX,bybit.id",
+    "DOMAIN,bkcode.vip",
+    "DOMAIN,newshare.bwb.global",
+    "DOMAIN,static.bgbstatic.com",
+    "DOMAIN,web3.bitget.site",
+    "DOMAIN,dt0q2gt1jpyrq.cloudfront.net",
+    "DOMAIN,bybit.onelink.me",
+    "DOMAIN,payward.com",
+    "DOMAIN,www.payward.com"
+  ];
   const found = (config.proxies || []).some(p => p.name === node);
   const target = found ? node : "REJECT";
   const pinned = matches.map(rule => rule + "," + target);

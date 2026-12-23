@@ -25,5 +25,21 @@ prepend:
 - DOMAIN-SUFFIX,bitkeep.org,🇨🇳 Taiwan 01
 - DOMAIN-SUFFIX,bitkeep.io,🇨🇳 Taiwan 01
 - DOMAIN-SUFFIX,bitgetimg.com,🇨🇳 Taiwan 01
+- DOMAIN-SUFFIX,bgwapi.io,🇨🇳 Taiwan 01
+- DOMAIN-SUFFIX,bitkeep.vip,🇨🇳 Taiwan 01
+- DOMAIN-SUFFIX,bitgetwallet.io,🇨🇳 Taiwan 01
+- DOMAIN-SUFFIX,bybit.tr,🇨🇳 Taiwan 01
+- DOMAIN-SUFFIX,bybit.kz,🇨🇳 Taiwan 01
+- DOMAIN-SUFFIX,bybitgeorgia.ge,🇨🇳 Taiwan 01
+- DOMAIN-SUFFIX,bybit.ae,🇨🇳 Taiwan 01
+- DOMAIN-SUFFIX,bybit.id,🇨🇳 Taiwan 01
+- DOMAIN,bkcode.vip,🇨🇳 Taiwan 01
+- DOMAIN,newshare.bwb.global,🇨🇳 Taiwan 01
+- DOMAIN,static.bgbstatic.com,🇨🇳 Taiwan 01
+- DOMAIN,web3.bitget.site,🇨🇳 Taiwan 01
+- DOMAIN,dt0q2gt1jpyrq.cloudfront.net,🇨🇳 Taiwan 01
+- DOMAIN,bybit.onelink.me,🇨🇳 Taiwan 01
+- DOMAIN,payward.com,🇨🇳 Taiwan 01
+- DOMAIN,www.payward.com,🇨🇳 Taiwan 01
 append: []
 delete: []
