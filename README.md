@@ -82,11 +82,11 @@ rules:
 
 ## 规则范围
 
-当前共 42 条。主分支的 `rules.yaml`、`prepend.yaml`、`override.js` 和 Stash 兼容副本，与 stash、shadowrocket 分支使用相同的域名表。整合版经 Loon-Rules 同步到 OpenClash-Loon-Rules。已用整合版时只需更新 `02-wallet` 规则集，不要叠加第二个同名策略组。
+当前共 41 条。主分支的 `rules.yaml`、`prepend.yaml`、`override.js` 和 Stash 兼容副本，与 stash、shadowrocket 分支使用相同的域名表。整合版经 Loon-Rules 同步到 OpenClash-Loon-Rules。已用整合版时只需更新 `02-wallet` 规则集，不要叠加第二个同名策略组。
 
 - Bitget Wallet 覆盖[开放接口](https://web3.bitget.com/en/docs/authentication)、[应用跳转](https://web3.bitget.com/en/docs/configuration/deeplink)、[资源和分享链接](https://web3.bitget.com/en/wallet-download)及[代币图标](https://web3.bitget.com/en/docs/market/token)。CloudFront 仅匹配文档中的具体主机。
 - Bybit 覆盖[各地区的品牌域名](https://bybit-exchange.github.io/docs/v5/guide)和[行情连接](https://bybit-exchange.github.io/docs/v5/ws/connect)。[下载页](https://www.bybit.com/en/download/)的跳转只匹配 `bybit.onelink.me`。
-- Krak 的登录、下载和支持域名由 `kraken.com` 和 `krak.app` 的后缀规则覆盖。另补[官方支持页](https://support.krak.app/)链接的 Payward 官网及其 www 跳转，仅匹配这两个主机。它们是外链，不能据此认定 App 的登录或付款接口已全部覆盖。
+- Krak 的登录、下载和支持域名由 `kraken.com` 和 `krak.app` 的后缀规则覆盖。[官方支持页](https://support.krak.app/)链接的 Payward 官网按 payward.com 后缀匹配，包含所有子域名。这是扩大分流范围，不能据此认定 App 的登录或付款接口已全部覆盖。
 
 验证时查看实际请求的主机名和命中策略。共享平台不按品牌关键词或整片 CDN 匹配。
 

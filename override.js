@@ -42,8 +42,7 @@ function main(config) {
     "DOMAIN,web3.bitget.site",
     "DOMAIN,dt0q2gt1jpyrq.cloudfront.net",
     "DOMAIN,bybit.onelink.me",
-    "DOMAIN,payward.com",
-    "DOMAIN,www.payward.com"
+    "DOMAIN-SUFFIX,payward.com"
   ];
   const found = (config.proxies || []).some(p => p.name === node);
   const target = found ? node : "REJECT";

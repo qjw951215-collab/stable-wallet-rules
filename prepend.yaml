@@ -39,7 +39,6 @@ prepend:
 - DOMAIN,web3.bitget.site,🇨🇳 Taiwan 01
 - DOMAIN,dt0q2gt1jpyrq.cloudfront.net,🇨🇳 Taiwan 01
 - DOMAIN,bybit.onelink.me,🇨🇳 Taiwan 01
-- DOMAIN,payward.com,🇨🇳 Taiwan 01
-- DOMAIN,www.payward.com,🇨🇳 Taiwan 01
+- DOMAIN-SUFFIX,payward.com,🇨🇳 Taiwan 01
 append: []
 delete: []
