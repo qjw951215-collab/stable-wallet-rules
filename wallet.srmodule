@@ -47,5 +47,4 @@ DOMAIN,static.bgbstatic.com,{{{固定出口}}}
 DOMAIN,web3.bitget.site,{{{固定出口}}}
 DOMAIN,dt0q2gt1jpyrq.cloudfront.net,{{{固定出口}}}
 DOMAIN,bybit.onelink.me,{{{固定出口}}}
-DOMAIN,payward.com,{{{固定出口}}}
-DOMAIN,www.payward.com,{{{固定出口}}}
+DOMAIN-SUFFIX,payward.com,{{{固定出口}}}
